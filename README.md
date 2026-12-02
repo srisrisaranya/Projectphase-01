@@ -13,7 +13,7 @@ When a suspected incident is detected, the system generates an annotated image c
 
 The prototype is developed and tested using CCTV incident image sequences in a Kaggle Notebook environment. It is designed to assist security personnel by highlighting potentially important events for human verification. It does not independently confirm criminal activity.
 
-2. Objectives
+# 2. Objectives
 
 Develop an automated CCTV surveillance system using computer vision.
 
@@ -31,7 +31,7 @@ Send automatic incident notifications through Telegram.
 
 Evaluate the system using incident-level detection results.
 
-3. Technologies Used
+# 3. Technologies Used
 
 Technology and Purpose
 
@@ -83,7 +83,7 @@ Visual Studio Code
 
 Code editing and project management
 
-4. System Architecture
+# 4. System Architecture
 
 The system follows a multi-stage computer vision architecture.
 
@@ -143,7 +143,7 @@ The notification contains the incident category, camera or incident name, timest
 
 The system stores incident-level results, alert information, and annotated snapshots. CSV reports are generated for evaluating the detection performance.
 
-5. Incident Detection Categories
+# 5. Incident Detection Categories
 
 The prototype uses the following incident categories:
 
@@ -181,7 +181,7 @@ No incident rule has been triggered
 
 The system may assign more than one incident label to a sequence. These are automated rule-based predictions and require human verification.
 
-6. Working Methodology
+# 6. Working Methodology
 
 The project works through the following steps:
 
@@ -213,7 +213,7 @@ Save incident results and alert information in CSV files.
 
 Evaluate detection performance using labelled incident data.
 
-7. Dataset Information
+# 7. Dataset Information
 
 The prototype uses CCTV incident image sequences organised into folders such as Incident 1, Incident 2, and so on.
 
@@ -243,7 +243,7 @@ Check that the incident folders and image files are accessible under /kaggle/inp
 
 Use the dataset directory as the input for the incident detection program.
 
-8. Project Implementation
+# 8. Project Implementation
 
 The main implementation is developed in Python and executed through a Kaggle Notebook.
 
@@ -349,7 +349,7 @@ Number of people detected.
 
 Automatic verification message.
 
-10. Requirements
+# 10. Requirements
 
 Software Requirements
 
@@ -387,7 +387,7 @@ lap
 
 The Kaggle environment may already contain some of these packages. Install only the missing dependencies and avoid unnecessarily replacing the existing PyTorch installation.
 
-11. How to Run the Project
+# 11. How to Run the Project
 
 Step 1: Open Kaggle
 
@@ -475,7 +475,7 @@ Run the strict baseline:
 
 The evaluation generates incident-level results and compares the detection performance of the two configurations.
 
-12. Evaluation and Results
+# 12. Evaluation and Results
 
 The prototype was evaluated using 31 unique CCTV incident sequences.
 
@@ -505,7 +505,7 @@ Repeated 1,000-split evaluation of the high-recall setting
 
 The repeated-split evaluation reported a 5th–95th percentile range of 45%–82%.
 
-Label-Based Evaluation
+# Label-Based Evaluation
 
 The 31 sequences were manually labelled as:
 
@@ -533,7 +533,7 @@ These results show that the system can identify possible incidents, but its abil
 
 ---
 
-Applications
+# Applications
 
 CCTV surveillance in public places.
 
@@ -1825,6 +1825,7 @@ if __name__ == "__main__":
 
 
 ## References
+```
 
 [1] R. Pisati, R. Astya and P. Chauhan, “A Profound Review of AI-Driven Crime Detection in CCTV Videos,” CCICT, 2024.
 [2] N. Dianasari, M. Somantri and A. Triwiyatno, “Deep Learning-Based Shoplifting Detection Using YOLOv8 on CCTV Footage,” EECSI, 2025.
@@ -1835,5 +1836,5 @@ if __name__ == "__main__":
 [7] Telegram, Telegram Bot API Documentation. https://core.telegram.org/bots/api
 [8] “AI-Enabled Roadside Crime Detection Using Real-World CCTV Surveillance Data,” dataset README.
 
-
+```
 
