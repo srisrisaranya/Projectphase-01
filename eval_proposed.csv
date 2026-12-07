@@ -1,0 +1,32 @@
+incident,n_frames,labels,first_alert_frame,alert_frames,peak_risk,max_persons,min_dist_norm,alerted,miss_reason,key,label,crime_frame
+Incident 1,5,"SUSPECTED_INCIDENT,THREATENING",2.0,1,71.1,3,0.05736802413273001,True,,incident 1,THEFT,2.0
+Incident 2,9,"BEATEN,SUSPECTED_INCIDENT,SUSPECTED_THEFT",1.0,3,85.6,3,0.04688820055281687,True,,incident 2,THREATEN,1.0
+Incident 3,10,SUSPECTED_INCIDENT,1.0,1,69.0,3,0.10842287461257404,True,,incident 3,THREATEN,7.0
+Incident 4,15,SUSPECTED_INCIDENT,3.0,1,67.7,2,0.06357413866338432,True,,incident 4,THEFT,10.0
+Incident 5,16,"BEATEN,SUSPECTED_INCIDENT",2.0,2,85.0,7,0.040704855639909034,True,,incident 5,FIGHT,11.0
+Incident 6,14,"BEATEN,SUSPECTED_INCIDENT",1.0,2,84.8,4,0.07045895547817667,True,,incident 6,THEFT,5.0
+Incident 7,3,,,0,0.0,2,0.2852073238826313,False,"interaction found, but no rule or risk threshold met",incident 7,OTHER,
+Incident 8,3,,,0,0.0,1,1.0,False,fewer than 2 persons detected,incident 8,THREATEN,2.0
+Incident 9,6,,,0,0.0,1,1.0,False,fewer than 2 persons detected,incident 9,THEFT,2.0
+Incident 10,4,,,0,0.0,3,0.10377077102498085,False,"interaction found, but no rule or risk threshold met",incident 10,ASSAULT,3.0
+Incident 11,4,"SUSPECTED_INCIDENT,THREATENING",1.0,2,81.8,7,0.05243426268615166,True,,incident 11,THREATEN,4.0
+Incident 12,9,"BEATEN,SUSPECTED_INCIDENT",2.0,2,77.2,6,0.07916609159901546,True,,incident 12,FIGHT,5.0
+Incident 13,7,SUSPECTED_INCIDENT,1.0,1,61.7,4,0.1380642676841838,True,,incident 13,THEFT,3.0
+Incident 14,6,SUSPECTED_INCIDENT,1.0,1,62.0,3,0.2166933391214732,True,,incident 14,ASSAULT,3.0
+Incident 15,3,BEATEN,1.0,1,80.9,4,0.10364884255954185,True,,incident 15,THEFT,2.0
+Incident 16,8,"BEATEN,SUSPECTED_INCIDENT",1.0,2,94.0,4,0.04870977899000127,True,,incident 16,ASSAULT,1.0
+Incident 17,4,SUSPECTED_INCIDENT,4.0,1,63.9,2,0.16552671996576396,True,,incident 17,FIGHT,2.0
+Incident 18,9,"SUSPECTED_INCIDENT,SUSPECTED_THEFT,THREATENING,VEHICLE_SNATCHING",1.0,2,76.4,4,0.0653508653425198,True,,incident 18,THEFT,5.0
+Incident 19,5,,,0,0.0,2,0.06812938852885142,False,"interaction found, but no rule or risk threshold met",incident 19,FIGHT,5.0
+Incident 20,7,"SUSPECTED_INCIDENT,VEHICLE_SNATCHING",1.0,2,83.1,3,0.07599624754096573,True,,incident 20,ASSAULT,2.0
+Incident 21,4,,,0,0.0,2,0.48624600644931887,False,people never close enough,incident 21,ASSAULT,2.0
+Incident 22,5,,,0,0.0,2,0.09913679408015019,False,"interaction found, but no rule or risk threshold met",incident 22,ASSAULT,2.0
+Incident 23,7,BEATEN,3.0,1,87.0,6,0.07624225115519782,True,,incident 23,FIGHT,2.0
+Incident 24,6,,,0,0.0,2,0.06768482481903836,False,"interaction found, but no rule or risk threshold met",incident 24,THEFT,2.0
+Incident 25,7,,,0,0.0,4,0.12925689862814713,False,"interaction found, but no rule or risk threshold met",incident 25,THREATEN,5.0
+Incident 27,6,"SUSPECTED_INCIDENT,SUSPECTED_THEFT",1.0,2,71.9,2,0.40012369050695595,True,,incident 27,THEFT,3.0
+Incident 28,2,SUSPECTED_INCIDENT,1.0,1,80.9,3,0.16664653346081598,True,,incident 28,OTHER,
+Incident 29,2,BEATEN,1.0,1,88.8,3,0.05136952270513608,True,,incident 29,THEFT,1.0
+Incident 30,6,SUSPECTED_INCIDENT,1.0,1,66.8,2,0.19346487888476596,True,,incident 30,OTHER,
+Incident 31,3,,,0,0.0,1,1.0,False,fewer than 2 persons detected,incident 31,THREATEN,2.0
+Incident 32,2,"BEATEN,SUSPECTED_INCIDENT,THREATENING",1.0,1,89.4,11,0.04824809421716772,True,,incident 32,FIGHT,2.0

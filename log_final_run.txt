@@ -1,0 +1,87 @@
+duplicate skipped: Incident 26
+duplicate skipped: Incident 33
+duplicate skipped: incident 34
+duplicate skipped: incident 35
+duplicate skipped: incident 36
+duplicate skipped: incident 37
+duplicate skipped: incident 38
+Running 31 incidents [profile=high]
+[dry-run] ALERT: THREATENING | Camera: Incident 1 | Time: 2026-11-22 07:26:16 | Heuristic risk: 71/100 | persons in frame: 2 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 1_20261122_072616_THREATENING.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 1 | Time: 2026-11-22 07:26:16 | Heuristic risk: 70/100 | persons in frame: 2 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 1_20261122_072616_SUSPECTED_INCIDENT.jpg
+Incident 1: SUSPECTED_INCIDENT,THREATENING
+[dry-run] ALERT: BEATEN | Camera: Incident 2 | Time: 2026-11-22 07:26:17 | Heuristic risk: 72/100 | persons in frame: 3 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 2_20261122_072617_BEATEN.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 2 | Time: 2026-11-22 07:26:17 | Heuristic risk: 74/100 | persons in frame: 2 | Signals: motion+object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 2_20261122_072617_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: POSSIBLE THEFT / SNATCHING | Camera: Incident 2 | Time: 2026-11-22 07:26:17 | Heuristic risk: 72/100 | persons in frame: 3 | Signals: item-moved-near-contact | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 2_20261122_072617_SUSPECTED_THEFT.jpg
+Incident 2: BEATEN,SUSPECTED_INCIDENT,SUSPECTED_THEFT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 3 | Time: 2026-11-22 07:26:18 | Heuristic risk: 67/100 | persons in frame: 3 | Signals: object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 3_20261122_072618_SUSPECTED_INCIDENT.jpg
+Incident 3: SUSPECTED_INCIDENT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 4 | Time: 2026-11-22 07:26:20 | Heuristic risk: 68/100 | persons in frame: 2 | Signals: motion, object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 4_20261122_072620_SUSPECTED_INCIDENT.jpg
+Incident 4: SUSPECTED_INCIDENT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 5 | Time: 2026-11-22 07:26:22 | Heuristic risk: 66/100 | persons in frame: 2 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 5_20261122_072622_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: BEATEN | Camera: Incident 5 | Time: 2026-11-22 07:26:22 | Heuristic risk: 80/100 | persons in frame: 7 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 5_20261122_072622_BEATEN.jpg
+Incident 5: BEATEN,SUSPECTED_INCIDENT
+[dry-run] ALERT: BEATEN | Camera: Incident 6 | Time: 2026-11-22 07:26:23 | Heuristic risk: 70/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 6_20261122_072623_BEATEN.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 6 | Time: 2026-11-22 07:26:23 | Heuristic risk: 64/100 | persons in frame: 3 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 6_20261122_072623_SUSPECTED_INCIDENT.jpg
+Incident 6: BEATEN,SUSPECTED_INCIDENT
+Incident 7: no alert
+Incident 8: no alert
+Incident 9: no alert
+Incident 10: no alert
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 11 | Time: 2026-11-22 07:26:25 | Heuristic risk: 66/100 | persons in frame: 7 | Signals: pose | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 11_20261122_072625_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: THREATENING | Camera: Incident 11 | Time: 2026-11-22 07:26:25 | Heuristic risk: 69/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 11_20261122_072625_THREATENING.jpg
+Incident 11: SUSPECTED_INCIDENT,THREATENING
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 12 | Time: 2026-11-22 07:26:26 | Heuristic risk: 65/100 | persons in frame: 2 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 12_20261122_072626_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: BEATEN | Camera: Incident 12 | Time: 2026-11-22 07:26:26 | Heuristic risk: 77/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 12_20261122_072626_BEATEN.jpg
+Incident 12: BEATEN,SUSPECTED_INCIDENT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 13 | Time: 2026-11-22 07:26:27 | Heuristic risk: 62/100 | persons in frame: 4 | Signals: pose | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 13_20261122_072627_SUSPECTED_INCIDENT.jpg
+Incident 13: SUSPECTED_INCIDENT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 14 | Time: 2026-11-22 07:26:27 | Heuristic risk: 62/100 | persons in frame: 3 | Signals: pose, pose+object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 14_20261122_072627_SUSPECTED_INCIDENT.jpg
+Incident 14: SUSPECTED_INCIDENT
+[dry-run] ALERT: BEATEN | Camera: Incident 15 | Time: 2026-11-22 07:26:27 | Heuristic risk: 81/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 15_20261122_072627_BEATEN.jpg
+Incident 15: BEATEN
+[dry-run] ALERT: BEATEN | Camera: Incident 16 | Time: 2026-11-22 07:26:28 | Heuristic risk: 94/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 16_20261122_072628_BEATEN.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 16 | Time: 2026-11-22 07:26:28 | Heuristic risk: 68/100 | persons in frame: 2 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 16_20261122_072628_SUSPECTED_INCIDENT.jpg
+Incident 16: BEATEN,SUSPECTED_INCIDENT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 17 | Time: 2026-11-22 07:26:28 | Heuristic risk: 64/100 | persons in frame: 2 | Signals: motion | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 17_20261122_072628_SUSPECTED_INCIDENT.jpg
+Incident 17: SUSPECTED_INCIDENT
+[dry-run] ALERT: THREATENING | Camera: Incident 18 | Time: 2026-11-22 07:26:29 | Heuristic risk: 76/100 | persons in frame: 4 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 18_20261122_072629_THREATENING.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 18 | Time: 2026-11-22 07:26:29 | Heuristic risk: 71/100 | persons in frame: 4 | Signals: object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 18_20261122_072629_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: POSSIBLE VEHICLE SNATCHING | Camera: Incident 18 | Time: 2026-11-22 07:26:29 | Heuristic risk: 72/100 | persons in frame: 3 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 18_20261122_072629_VEHICLE_SNATCHING.jpg
+[dry-run] ALERT: POSSIBLE THEFT / SNATCHING | Camera: Incident 18 | Time: 2026-11-22 07:26:29 | Heuristic risk: 72/100 | persons in frame: 3 | Signals: item-moved-near-contact | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 18_20261122_072629_SUSPECTED_THEFT.jpg
+Incident 18: SUSPECTED_INCIDENT,SUSPECTED_THEFT,THREATENING,VEHICLE_SNATCHING
+Incident 19: no alert
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 20 | Time: 2026-11-22 07:26:31 | Heuristic risk: 62/100 | persons in frame: 3 | Signals: object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 20_20261122_072631_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: POSSIBLE VEHICLE SNATCHING | Camera: Incident 20 | Time: 2026-11-22 07:26:31 | Heuristic risk: 77/100 | persons in frame: 2 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 20_20261122_072631_VEHICLE_SNATCHING.jpg
+Incident 20: SUSPECTED_INCIDENT,VEHICLE_SNATCHING
+Incident 21: no alert
+Incident 22: no alert
+[dry-run] ALERT: BEATEN | Camera: Incident 23 | Time: 2026-11-22 07:26:33 | Heuristic risk: 87/100 | persons in frame: 2 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 23_20261122_072633_BEATEN.jpg
+Incident 23: BEATEN
+Incident 24: no alert
+Incident 25: no alert
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 27 | Time: 2026-11-22 07:26:35 | Heuristic risk: 51/100 | persons in frame: 2 | Signals: object | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 27_20261122_072635_SUSPECTED_INCIDENT.jpg
+[dry-run] ALERT: POSSIBLE THEFT / SNATCHING | Camera: Incident 27 | Time: 2026-11-22 07:26:35 | Heuristic risk: 72/100 | persons in frame: 2 | Signals: item-moved-near-contact | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 27_20261122_072635_SUSPECTED_THEFT.jpg
+Incident 27: SUSPECTED_INCIDENT,SUSPECTED_THEFT
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 28 | Time: 2026-11-22 07:26:35 | Heuristic risk: 81/100 | persons in frame: 3 | Signals: pose | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 28_20261122_072635_SUSPECTED_INCIDENT.jpg
+Incident 28: SUSPECTED_INCIDENT
+[dry-run] ALERT: BEATEN | Camera: Incident 29 | Time: 2026-11-22 07:26:36 | Heuristic risk: 89/100 | persons in frame: 3 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 29_20261122_072636_BEATEN.jpg
+Incident 29: BEATEN
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 30 | Time: 2026-11-22 07:26:36 | Heuristic risk: 60/100 | persons in frame: 2 | Signals: pose | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 30_20261122_072636_SUSPECTED_INCIDENT.jpg
+Incident 30: SUSPECTED_INCIDENT
+Incident 31: no alert
+[dry-run] ALERT: BEATEN | Camera: Incident 32 | Time: 2026-11-22 07:26:37 | Heuristic risk: 89/100 | persons in frame: 11 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 32_20261122_072637_BEATEN.jpg
+[dry-run] ALERT: THREATENING | Camera: Incident 32 | Time: 2026-11-22 07:26:37 | Heuristic risk: 74/100 | persons in frame: 11 | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 32_20261122_072637_THREATENING.jpg
+[dry-run] ALERT: SUSPECTED INCIDENT | Camera: Incident 32 | Time: 2026-11-22 07:26:37 | Heuristic risk: 66/100 | persons in frame: 11 | Signals: pose | Automatic detection, please verify. -> /kaggle/working/alerts/Incident 32_20261122_072637_SUSPECTED_INCIDENT.jpg
+Incident 32: BEATEN,SUSPECTED_INCIDENT,THREATENING
+
+=== Incident detection (high profile) ===
+Incident detection rate: 21/31 = 67.7%
+Theft/snatching-type alerts: 4/31 = 12.9%
+Median frame of first alert: 1 (of ~6 frames)
+Missed incidents by reason:
+miss_reason
+interaction found, but no rule or risk threshold met    6
+fewer than 2 persons detected                           3
+people never close enough                               1
+
+Per-incident results saved to /kaggle/working/incident_results.csv

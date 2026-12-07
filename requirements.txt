@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+pandas
+Pillow
+requests
+pillow-heif
+scikit-learn
+joblib

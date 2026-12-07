@@ -1,0 +1,71 @@
+duplicate skipped: Incident 26
+duplicate skipped: Incident 33
+duplicate skipped: incident 34
+duplicate skipped: incident 35
+duplicate skipped: incident 36
+duplicate skipped: incident 37
+duplicate skipped: incident 38
+Running 31 incidents [profile=high]
+Incident 1: SUSPECTED_INCIDENT,THREATENING
+Incident 2: BEATEN,SUSPECTED_INCIDENT,SUSPECTED_THEFT
+Incident 3: SUSPECTED_INCIDENT
+Incident 4: SUSPECTED_INCIDENT
+Incident 5: BEATEN,SUSPECTED_INCIDENT
+Incident 6: BEATEN,SUSPECTED_INCIDENT
+Incident 7: no alert
+Incident 8: no alert
+Incident 9: no alert
+Incident 10: no alert
+Incident 11: SUSPECTED_INCIDENT,THREATENING
+Incident 12: BEATEN,SUSPECTED_INCIDENT
+Incident 13: SUSPECTED_INCIDENT
+Incident 14: SUSPECTED_INCIDENT
+Incident 15: BEATEN
+Incident 16: BEATEN,SUSPECTED_INCIDENT
+Incident 17: SUSPECTED_INCIDENT
+Incident 18: SUSPECTED_INCIDENT,SUSPECTED_THEFT,THREATENING,VEHICLE_SNATCHING
+Incident 19: no alert
+Incident 20: SUSPECTED_INCIDENT,VEHICLE_SNATCHING
+Incident 21: no alert
+Incident 22: no alert
+Incident 23: BEATEN
+Incident 24: no alert
+Incident 25: no alert
+Incident 27: SUSPECTED_INCIDENT,SUSPECTED_THEFT
+Incident 28: SUSPECTED_INCIDENT
+Incident 29: BEATEN
+Incident 30: SUSPECTED_INCIDENT
+Incident 31: no alert
+Incident 32: BEATEN,SUSPECTED_INCIDENT,THREATENING
+
+=== Evaluation vs your labels [profile=high, confirm=1, rel_prox=3.2] ===
+
+Crime incidents (your label is not OTHER): 28
+  any alert: 19/28 = 67.9%
+OTHER sequences (unclear or normal): 2/3 alerted (only 3 sequences, so a rough indicator, not a false-alert rate)
+
+Per label: typed alert = an alert of the matching type fired at least once in the incident
+   label  n any_alert typed_alert  typed_recall
+   THEFT 10      8/10        2/10         0.200
+ ASSAULT  6       3/6         1/6         0.167
+   FIGHT  6       5/6         4/6         0.667
+THREATEN  6       3/6         1/6         0.167
+
+Alert-type precision: of incidents that got an alert of this type, how many carry the matching label
+alert_type  incidents_alerted  matching_label  precision
+     THEFT                  4               2      0.500
+  VIOLENCE                  9               5      0.556
+    THREAT                  4               1      0.250
+
+Which alert types fired, by your label (an incident can count in several columns):
+          none  GENERIC  THEFT  VIOLENCE  THREAT
+ASSAULT      3        3      1         1       0
+FIGHT        1        4      0         4       1
+OTHER        1        2      0         0       0
+THEFT        2        6      2         3       2
+THREATEN     3        3      1         1       1
+
+Alert timing vs your crime frame (19 incidents with both): before crime 13, at crime frame 4, after 2; median lag -2.0 frames
+(an alert before the crime frame means two people were close earlier, not that the crime was predicted)
+
+Per-incident table saved to /kaggle/working/evaluation_by_incident.csv

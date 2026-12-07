@@ -1,0 +1,36 @@
+Caching detections (YOLO runs once per frame)...
+duplicate skipped: Incident 26
+duplicate skipped: Incident 33
+duplicate skipped: incident 34
+duplicate skipped: incident 35
+duplicate skipped: incident 36
+duplicate skipped: incident 37
+duplicate skipped: incident 38
+
+=== Sweep: detection vs settings ===
+ profile  confirm_frames  rel_prox require_signal detected  detection_rate theft_type
+balanced               2       NaN           None     3/31           0.097       0/31
+balanced               1       NaN           None    13/31           0.419       2/31
+    high               2       1.6           True    10/31           0.323       1/31
+    high               2       1.6          False    10/31           0.323       1/31
+    high               2       2.4           True    11/31           0.355       1/31
+    high               2       2.4          False    11/31           0.355       1/31
+    high               2       3.2           True    12/31           0.387       1/31
+    high               2       3.2          False    12/31           0.387       1/31
+    high               1       1.6           True    18/31           0.581       3/31
+    high               1       1.6          False    24/31           0.774       3/31
+    high               1       2.4           True    20/31           0.645       3/31
+    high               1       2.4          False    26/31           0.839       3/31
+    high               1       3.2           True    21/31           0.677       4/31
+    high               1       3.2          False    27/31           0.871       4/31
+
+(no --negatives given: false-alert rates unknown, so higher detection is not yet meaningful)
+
+Saved to /kaggle/working/incident_results_sweep.csv. Pick a row, then run with e.g. --rel-prox 2.4 --confirm 1 --no-require-signal
+
+=== Repeated random splits: 20 tune / 11 test, 1000 repetitions ===
+selected setting, held-out detection : mean 0.633 (sd 0.124, 5-95%: 0.45-0.82)
+strict baseline, 2-frame confirm     : mean 0.095 (sd 0.073, 5-95%: 0.00-0.18)
+strict baseline, 1-frame confirm     : mean 0.419 (sd 0.122, 5-95%: 0.27-0.64)
+most often selected (confirm, rel_prox): [((1, 3.2), '64%'), ((1, 2.4), '32%'), ((1, 1.6), '4%')]
+(splits overlap, so the sd understates the uncertainty of a new dataset)
