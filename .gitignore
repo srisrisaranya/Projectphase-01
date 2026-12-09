@@ -1,8 +1,7 @@
 __pycache__/
 *.pyc
-.venv/
-venv/
 .env
+venv/
+.venv/
 .ipynb_checkpoints/
-.DS_Store
-*.mp4
+kaggle.json
